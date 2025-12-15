@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/drawable_arrow_left.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/drawable/arrow_left.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/drawable_heart.png.flat",
+        "source": "com.example.obstacleracer.app-main-33:/drawable/heart.png"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/drawable_road_background_simple.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/drawable/road_background_simple.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/drawable_button_background.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/drawable/button_background.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/xml_backup_rules.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/drawable_arrow_right.xml.flat",
+        "source": "com.example.obstacleracer.app-main-33:/drawable/arrow_right.xml"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/drawable_player_car.png.flat",
+        "source": "com.example.obstacleracer.app-main-33:/drawable/player_car.png"
+    },
+    {
+        "merged": "com.example.obstacleracer.app-merged_res-31:/drawable_obstacle.png.flat",
+        "source": "com.example.obstacleracer.app-main-33:/drawable/obstacle.png"
+    }
+]

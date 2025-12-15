@@ -1,0 +1,34 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable arrow_left
+drawable arrow_right
+drawable button_background
+drawable heart
+drawable ic_launcher_foreground
+drawable obstacle
+drawable player_car
+drawable road_background_simple
+id controlButtons
+id gameLayout
+id heart1
+id heart2
+id heart3
+id leftButton
+id livesLayout
+id player
+id rightButton
+id scoreText
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.ObstacleRacer
+xml backup_rules
+xml data_extraction_rules

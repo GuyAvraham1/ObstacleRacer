@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Road surface (dark gray) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#3C3C3C" />
+        </shape>
+    </item>
+    
+    <!-- Left lane line (white, 33% from left) -->
+    <item
+        android:left="0dp"
+        android:right="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+            <size android:width="4dp" />
+        </shape>
+    </item>
+    
+    <!-- Right lane line (white, 66% from left) -->
+    <item
+        android:left="0dp"
+        android:right="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+            <size android:width="4dp" />
+        </shape>
+    </item>
+    
+    <!-- Road edges (yellow) - Left side -->
+    <item
+        android:left="8dp"
+        android:right="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFD700" />
+            <size android:width="6dp" />
+        </shape>
+    </item>
+    
+    <!-- Road edges (yellow) - Right side -->
+    <item
+        android:left="0dp"
+        android:right="8dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFD700" />
+            <size android:width="6dp" />
+        </shape>
+    </item>
+    
+</layer-list>
